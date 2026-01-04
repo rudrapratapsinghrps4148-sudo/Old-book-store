@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Old Book Store</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="logo">📚 OldBookStore</div>
+  <input type="text" id="search" placeholder="Search books...">
+  <a href="cart.html" class="cart">🛒 <span id="cart-count">0</span></a>
+</nav>
+
+<div class="filters">
+  <select id="category">
+    <option value="all">All Categories</option>
+    <option value="6-10">Class 6–10</option>
+    <option value="11-12">Class 11–12</option>
+    <option value="competitive">Competitive</option>
+  </select>
+</div>
+
+<div class="products" id="products"></div>
+
+<script src="js/products.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
